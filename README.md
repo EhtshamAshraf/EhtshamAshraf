@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=com.smarty.jacket.photo.eidtor"><img src="https://play-lh.googleusercontent.com/Gekamf_wS6hPfamwIUTJFJCb9gAEBBbCXoyckZxCyFiKCTZn468Z2cA2tpNtAKHQL49REk_rk3IfGQKchTg1vFI=s192" width="72" height="72" alt="Smarty Jacket Editor"/></a><br/><b>Smarty Jacket Editor</b><br/><sub>10M+ downloads · my own project</sub></td>
-<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=io.familytime.dashboard"><img src="https://play-lh.googleusercontent.com/si9GwkIqYwidVkAKFbxQHJovCDAfUT17e9sAOh6TfMjha_QNf1b-hmLdtQ7b8sBpqW7EX101JBTk2WFxdt8nPg=s192" width="72" height="72" alt="FamilyTime"/></a><br/><b>FamilyTime</b><br/><sub>1M+ downloads · at YumyApps</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=io.familytime.dashboard"><img src="https://play-lh.googleusercontent.com/si9GwkIqYwidVkAKFbxQHJovCDAfUT17e9sAOh6TfMjha_QNf1b-hmLdtQ7b8sBpqW7EX101JBTk2WFxdt8nPg=s192" width="72" height="72" alt="FamilyTime"/></a><br/><b>FamilyTime</b><br/><sub>4M+ installs · at YumyApps</sub></td>
 <td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.kupola.parental.control.parent"><img src="https://play-lh.googleusercontent.com/iQ28VDb0jJisAKb79YQZWtjTwJGVu7v96UOQ4GfDg8parIHTG1rGp63t7_ABEgYZ4ZxxlJnFiuC5uSGRlGi8AQ=s192" width="72" height="72" alt="Kupola"/></a><br/><b>Kupola</b><br/><sub>child safety · at YumyApps</sub></td>
 </tr>
 </table>

@@ -16,15 +16,30 @@
 </tr>
 </table>
 
+## 🤖 AI apps
+
+<table>
+<tr>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.babymirror"><img src="https://play-lh.googleusercontent.com/qUOpJ0ecTNV9GAO6n1QqvbWzPNuvQiv80c_A8bY4ocPJIMmunZhsaCPt8wm8TfWIi14kR7HJNtR95Ay92NySnA=s192" width="72" height="72" alt="BabyMirror"/></a><br/><b>BabyMirror</b><br/><sub>AI baby generator</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.barbershot"><img src="https://play-lh.googleusercontent.com/J0bo1Pm2SOagHgHvRue7Ez_BCj6APAju1bTtnM1bVIpCSxhFN7PzIFGNj8RCvzhbFEwG4ZCdprH4SrrlkxPBqRQ=s192" width="72" height="72" alt="BarberShot"/></a><br/><b>BarberShot</b><br/><sub>AI men hairstyles</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.aihairstyle"><img src="https://play-lh.googleusercontent.com/bxR3MZs103l3Mq44-cMH7yUJKOjflTWkLtpnnRRVb6aHyn2_j5KD2jgTHGy_o5exDRjQ9Tn46_4gzfEW7yE=s192" width="72" height="72" alt="AI Hairstyle"/></a><br/><b>AI Hairstyle</b><br/><sub>Haircut &amp; color</sub></td>
+</tr>
+</table>
+
 ## 📱 My apps
+
+<p>23 apps live on Google Play under AppNest Utility Labs. A few of them:</p>
 
 <table>
 <tr>
 <td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=com.easystudio.speakercleaner"><img src="https://play-lh.googleusercontent.com/Gb4Pix1FJg3p4yNB_mJ1-CKbqUqsdJYPXYSeSG9us-Po2jP4HUvui9TTbcx1Q1G_8WiodMfVO6DSNB1Kbr1AqQ=s192" width="72" height="72" alt="Speaker Cleaner"/></a><br/><b>Speaker Cleaner</b><br/><sub>100K+ downloads</sub></td>
-<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.appblocker"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphYidviuQgZ6PGdTnDTXBeGFB7suSCQFpCHD94DBlSM6wZo6a76xjvhAXny7WLrinDnUpNWwNiH6mWhDGL9T7vb9pRiivrvO=s192" width="72" height="72" alt="App Blocker"/></a><br/><b>App Blocker</b><br/><sub>Reels &amp; Shorts</sub></td>
-<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.faceblur"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphY-M742LSdtW60_Xr-t72O4RD7cbLzjEAD0FmKI9EUhaOm_-UdUzS6UOAB_a_gIDLHdNW8CRl_LnZZ9SKe79kg8FseJPT8=s192" width="72" height="72" alt="Face Blur"/></a><br/><b>Face Blur</b><br/><sub>for video</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.periodandme"><img src="https://play-lh.googleusercontent.com/uV6LH7FsLfefnCW5LHXU67iRvo05dXilvRkvafe_D7fHeNm_K_ScvvvuL9xbh97Wre6nJPr5jeLoJzSuwOWqCw=s192" width="72" height="72" alt="Period &amp; Me"/></a><br/><b>Period &amp; Me</b><br/><sub>Period tracker</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.prayertimes"><img src="https://play-lh.googleusercontent.com/Ci5VlJzHcpvoSZVL4H4tBUiWaUEFWhXIRd2AGrI4CTi9A2YkPXFdoIzvdrofVe59BcuGbo4jxRCTdQsB4Fmzxw=s192" width="72" height="72" alt="Deen Time"/></a><br/><b>Deen Time</b><br/><sub>Muslim prayer times</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.alarmmissions"><img src="https://play-lh.googleusercontent.com/usf-NwB9shOzm-gIiRLQ-YFap0_LbyWcP5tc13UQU4FeoGF1taRpNMKq-szee84CSQXOEV0ablXVkxZ9EPyVCw=s192" width="72" height="72" alt="Alarm Clock"/></a><br/><b>Alarm Clock</b><br/><sub>Loud &amp; Missions</sub></td>
-<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.quotationmaker"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphaR4YGPnmo0i6LRgj0fE6t4IZ9rWOHAi_roU_4aPZT7oeVbbu5pxGDO9HKyBkgpNyt2ai9ux0iZY1Zf-weyRNDp5msbZB8=s192" width="72" height="72" alt="Quotation Maker"/></a><br/><b>Quotation Maker</b><br/><sub>Invoice app</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.faceblur"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphY-M742LSdtW60_Xr-t72O4RD7cbLzjEAD0FmKI9EUhaOm_-UdUzS6UOAB_a_gIDLHdNW8CRl_LnZZ9SKe79kg8FseJPT8=s192" width="72" height="72" alt="Face Blur"/></a><br/><b>Face Blur</b><br/><sub>for video</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.appblocker"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphYidviuQgZ6PGdTnDTXBeGFB7suSCQFpCHD94DBlSM6wZo6a76xjvhAXny7WLrinDnUpNWwNiH6mWhDGL9T7vb9pRiivrvO=s192" width="72" height="72" alt="App Blocker"/></a><br/><b>App Blocker</b><br/><sub>Reels &amp; Shorts</sub></td>
 </tr>
 </table>
 

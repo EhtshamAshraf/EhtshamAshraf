@@ -56,8 +56,10 @@
 ## 🛠️ What I do
 
 - **Native Android** in Kotlin and Java: MVVM, Coroutines, Room, WorkManager, foreground services
-- **Cross-platform** apps in Flutter with Riverpod
+- **Native iOS** in Swift and SwiftUI: async/await, Combine, Screen Time APIs, app extensions, Core Location, push notifications, StoreKit
+- **Cross-platform** Android and iOS apps in Flutter with Riverpod
 - **Backend** with NestJS, Prisma and PostgreSQL
+- **Mobile games** in Unity
 - **AI-assisted development** as part of my daily workflow
 
 ## 🧰 Toolbox
@@ -68,6 +70,8 @@
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android"/>
 <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
 <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
+<img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI"/>
+<img src="https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white" alt="Unity"/>
 <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>

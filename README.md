@@ -1,36 +1,62 @@
-# Hi, I'm Ehtsham 👋
+<p align="center"><img src="banner.png" alt="Ehtsham Ashraf, Senior Android Engineer" width="100%"/></p>
 
-**Senior Android Engineer** from Lahore, Pakistan, with 6+ years of building mobile apps.
+<p align="center">
+<a href="https://www.linkedin.com/in/ehtsham-ashraf-8aa1b11b3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://play.google.com/store/apps/dev?id=6341241525422776545"><img src="https://img.shields.io/badge/AppNest_Utility_Labs-0F9D58?style=for-the-badge&logo=googleplay&logoColor=white" alt="AppNest_Utility_Labs"/></a>
+<a href="https://play.google.com/store/apps/dev?id=4651384885561200423"><img src="https://img.shields.io/badge/BrosTechnofy-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="BrosTechnofy"/></a>
+</p>
 
-I work mainly in Kotlin, Java and Flutter, with NestJS and PostgreSQL on the backend, and I use AI-assisted development in my daily workflow.
+## 🚀 Featured
 
-## What I've worked on
+<table>
+<tr>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=com.smarty.jacket.photo.eidtor"><img src="https://play-lh.googleusercontent.com/Gekamf_wS6hPfamwIUTJFJCb9gAEBBbCXoyckZxCyFiKCTZn468Z2cA2tpNtAKHQL49REk_rk3IfGQKchTg1vFI=s192" width="72" height="72" alt="Smarty Jacket Editor"/></a><br/><b>Smarty Jacket Editor</b><br/><sub>10M+ downloads · my own project</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=io.familytime.dashboard"><img src="https://play-lh.googleusercontent.com/si9GwkIqYwidVkAKFbxQHJovCDAfUT17e9sAOh6TfMjha_QNf1b-hmLdtQ7b8sBpqW7EX101JBTk2WFxdt8nPg=s192" width="72" height="72" alt="FamilyTime"/></a><br/><b>FamilyTime</b><br/><sub>1M+ downloads · at YumyApps</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.kupola.parental.control.parent"><img src="https://play-lh.googleusercontent.com/iQ28VDb0jJisAKb79YQZWtjTwJGVu7v96UOQ4GfDg8parIHTG1rGp63t7_ABEgYZ4ZxxlJnFiuC5uSGRlGi8AQ=s192" width="72" height="72" alt="Kupola"/></a><br/><b>Kupola</b><br/><sub>child safety · at YumyApps</sub></td>
+</tr>
+</table>
 
-- **FamilyTime** – Android development and modernization of the parental control app ([Google Play](https://play.google.com/store/apps/details?id=io.familytime.dashboard), 1M+ downloads)
-- **Kupola** – parent app for a child safety product ([Google Play](https://play.google.com/store/apps/details?id=app.kupola.parental.control.parent))
-- **40+ published Android apps** contributed to at IOBits
-- **Smarty Men Jacket Photo Editor** – my personal project ([Google Play](https://play.google.com/store/apps/details?id=com.smarty.jacket.photo.eidtor), 10M+ downloads)
+## 📱 My apps
 
-## My own apps and games
+<table>
+<tr>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=com.easystudio.speakercleaner"><img src="https://play-lh.googleusercontent.com/Gb4Pix1FJg3p4yNB_mJ1-CKbqUqsdJYPXYSeSG9us-Po2jP4HUvui9TTbcx1Q1G_8WiodMfVO6DSNB1Kbr1AqQ=s192" width="72" height="72" alt="Speaker Cleaner"/></a><br/><b>Speaker Cleaner</b><br/><sub>100K+ downloads</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.appblocker"><img src="https://play-lh.googleusercontent.com/AEecphYidviuQgZ6PGdTnDTXBeGFB7suSCQFpCHD94DBlSM6wZo6a76xjvhAXny7WLrinDnUpNWwNiH6mWhDGL9T7vb9pRiivrvO=s192" width="72" height="72" alt="App Blocker"/></a><br/><b>App Blocker</b><br/><sub>Reels &amp; Shorts</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.faceblur"><img src="https://play-lh.googleusercontent.com/AEecphY-M742LSdtW60_Xr-t72O4RD7cbLzjEAD0FmKI9EUhaOm_-UdUzS6UOAB_a_gIDLHdNW8CRl_LnZZ9SKe79kg8FseJPT8=s192" width="72" height="72" alt="Face Blur"/></a><br/><b>Face Blur</b><br/><sub>for video</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.alarmmissions"><img src="https://play-lh.googleusercontent.com/usf-NwB9shOzm-gIiRLQ-YFap0_LbyWcP5tc13UQU4FeoGF1taRpNMKq-szee84CSQXOEV0ablXVkxZ9EPyVCw=s192" width="72" height="72" alt="Alarm Clock"/></a><br/><b>Alarm Clock</b><br/><sub>Loud &amp; Missions</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.quotationmaker"><img src="https://play-lh.googleusercontent.com/AEecphaR4YGPnmo0i6LRgj0fE6t4IZ9rWOHAi_roU_4aPZT7oeVbbu5pxGDO9HKyBkgpNyt2ai9ux0iZY1Zf-weyRNDp5msbZB8=s192" width="72" height="72" alt="Quotation Maker"/></a><br/><b>Quotation Maker</b><br/><sub>Invoice app</sub></td>
+</tr>
+</table>
 
-**[AppNest Utility Labs](https://play.google.com/store/apps/dev?id=6341241525422776545)**
-- [Speaker Cleaner: Water Eject](https://play.google.com/store/apps/details?id=com.easystudio.speakercleaner) (100K+ downloads)
-- [App Blocker: Reels & Shorts](https://play.google.com/store/apps/details?id=app.appblocker)
-- [Face Blur: Blur Face in Video](https://play.google.com/store/apps/details?id=app.faceblur)
-- [Alarm Clock: Loud & Missions](https://play.google.com/store/apps/details?id=app.alarmmissions)
-- [Quotation Maker: Invoice App](https://play.google.com/store/apps/details?id=app.quotationmaker)
+## 🎮 My games
 
-**[BrosTechnofy](https://play.google.com/store/apps/dev?id=4651384885561200423)**
-- [Offline Games: 1000 Levels](https://play.google.com/store/apps/details?id=com.joyloopgames.offline_games)
-- [Antistress Relaxing Mini Games](https://play.google.com/store/apps/details?id=app.calmminigames)
-- [Ashes & Lanterns: Love Story](https://play.google.com/store/apps/details?id=app.ashesandlanterns)
+<table>
+<tr>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=com.joyloopgames.offline_games"><img src="https://play-lh.googleusercontent.com/AEecphb1H2XEn4Dgqub8xnNwsrDaPtpvSPuAd9NV3CFJdoywTu-m4fQZcgSFYUcioF1BwYLJO5lwhmlbs_EKETO-GVqz577u6A=s192" width="72" height="72" alt="Offline Games"/></a><br/><b>Offline Games</b><br/><sub>1000 Levels</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.calmminigames"><img src="https://play-lh.googleusercontent.com/AEecphbVobEh_dTNnxJEAo4HaEjWJjbpcPxr2nqFLkgPbHPtDjmAD3kSf5BqjuVLnEuMqpr6DkwycZLq2ySymBXUTE-JqQR_nw=s192" width="72" height="72" alt="Antistress"/></a><br/><b>Antistress</b><br/><sub>Relaxing mini games</sub></td>
+<td align="center" valign="top" width="200"><a href="https://play.google.com/store/apps/details?id=app.ashesandlanterns"><img src="https://play-lh.googleusercontent.com/AEecpha8n_IdU0BbrVn0obJahiEUDnRZbQfhaX0WEvoM9ox36iZU6oFM5D9fhsPy2aPLPvzwqAUzqaTHUiUBwaIOsbd1FcSP4w=s192" width="72" height="72" alt="Ashes &amp; Lanterns"/></a><br/><b>Ashes &amp; Lanterns</b><br/><sub>Love story</sub></td>
+</tr>
+</table>
 
-## Tech
+## 🛠️ What I do
 
-`Kotlin` `Java` `Flutter` `Swift` `MVVM` `Coroutines` `Jetpack` `Firebase` `NestJS` `Prisma` `PostgreSQL`
+- **Native Android** in Kotlin and Java: MVVM, Coroutines, Room, WorkManager, foreground services
+- **Cross-platform** apps in Flutter with Riverpod
+- **Backend** with NestJS, Prisma and PostgreSQL
+- **AI-assisted development** as part of my daily workflow
 
-## Contact
+## 🧰 Toolbox
 
-[LinkedIn](https://www.linkedin.com/in/ehtsham-ashraf-8aa1b11b3)
+<p>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
+<img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/>
+</p>
 
-> Most of my work is in private client and company repositories.
+<sub>Also contributed to 40+ published Android apps at IOBits. Most of my work is in private client and company repositories.</sub>

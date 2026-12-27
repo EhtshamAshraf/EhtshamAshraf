@@ -11,6 +11,20 @@ I work mainly in Kotlin, Java and Flutter, with NestJS and PostgreSQL on the bac
 - **40+ published Android apps** contributed to at IOBits
 - **Smarty Men Jacket Photo Editor** – my personal project ([Google Play](https://play.google.com/store/apps/details?id=com.smarty.jacket.photo.eidtor), 10M+ downloads)
 
+## My own apps and games
+
+**[AppNest Utility Labs](https://play.google.com/store/apps/dev?id=6341241525422776545)**
+- [Speaker Cleaner: Water Eject](https://play.google.com/store/apps/details?id=com.easystudio.speakercleaner) (100K+ downloads)
+- [App Blocker: Reels & Shorts](https://play.google.com/store/apps/details?id=app.appblocker)
+- [Face Blur: Blur Face in Video](https://play.google.com/store/apps/details?id=app.faceblur)
+- [Alarm Clock: Loud & Missions](https://play.google.com/store/apps/details?id=app.alarmmissions)
+- [Quotation Maker: Invoice App](https://play.google.com/store/apps/details?id=app.quotationmaker)
+
+**[BrosTechnofy](https://play.google.com/store/apps/dev?id=4651384885561200423)**
+- [Offline Games: 1000 Levels](https://play.google.com/store/apps/details?id=com.joyloopgames.offline_games)
+- [Antistress Relaxing Mini Games](https://play.google.com/store/apps/details?id=app.calmminigames)
+- [Ashes & Lanterns: Love Story](https://play.google.com/store/apps/details?id=app.ashesandlanterns)
+
 ## Tech
 
 `Kotlin` `Java` `Flutter` `Swift` `MVVM` `Coroutines` `Jetpack` `Firebase` `NestJS` `Prisma` `PostgreSQL`
